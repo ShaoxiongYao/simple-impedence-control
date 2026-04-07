@@ -5,7 +5,8 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # Point to your libfranka build directory
-# set(Franka_DIR "/home/ydu/xiaoshen/franka_install/libfranka/build")
+# This variable is not necessary if you installed franka using deb package
+# set(Franka_DIR "/home/libfranka/build")
 
 find_package(Franka REQUIRED)
 find_package(Eigen3 REQUIRED)
